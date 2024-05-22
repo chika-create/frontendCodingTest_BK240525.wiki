@@ -1,1 +1,1 @@
-https://opendata.resas-portal.go.jp/docs/api/v1/index.html
+- [RESAS API仕様](https://opendata.resas-portal.go.jp/docs/api/v1/index.html)
